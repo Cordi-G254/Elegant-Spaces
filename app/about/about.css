@@ -5,6 +5,7 @@
 .about-page{
     background:#F5F5F5;
     color:#333;
+    position:relative;
 }
 
 /* ===========================
@@ -143,6 +144,19 @@
     font-size:18px;
 }
 
+/* Remove the default bullet dots and left indent from the list */
+.check-list{
+    list-style:none;
+    padding:0;
+}
+
+/* ::before inserts a checkmark before each <li> without it being in
+   the HTML. To change the symbol or color later, edit it here once. */
+.check-list li::before{
+    content:"✔";
+    margin-right:10px;
+    color:#C9A227; /* your gold accent */
+}
 /* ===========================
    CTA
 =========================== */
